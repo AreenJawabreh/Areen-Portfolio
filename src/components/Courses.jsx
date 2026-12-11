@@ -1,10 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { 
-    FaGraduationCap, FaCalendarAlt, FaYoutube, FaCertificate,
-    FaDatabase, FaCode, FaLaptop, FaChartLine, FaUsers,
-    FaFlask, FaBook, FaNetworkWired
-} from 'react-icons/fa';
+import { FaGraduationCap, FaCalendarAlt, FaDatabase, FaCode, FaLaptop, FaUsers, FaNetworkWired } from 'react-icons/fa';
 
 const courses = [
     {

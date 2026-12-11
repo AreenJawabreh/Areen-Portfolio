@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaBriefcase, FaCalendarAlt, FaMapMarkerAlt, FaTasks, FaCode, FaLaptopCode } from 'react-icons/fa';
+import { FaBriefcase, FaMapMarkerAlt, FaTasks, FaCode } from 'react-icons/fa';
 
 const experiences = [
     {
