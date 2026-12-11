@@ -25,21 +25,21 @@ const courses = [
         title: "C# Basics course",
         provider: "Guruhub",
         date: "October 2025",
-        icon: <FaCode className="text-blue-600 text-xl" />,
+        icon: <FaCode className="text-indigo-600 text-xl" />,
         category: "Programming"
     },
     {
         title: "PCB Design",
         provider: "IEEE",
         date: "Nov 2021",
-        icon: <FaLaptop className="text-blue-800 text-xl" />,
+        icon: <FaLaptop className="text-indigo-800 text-xl" />,
         category: "Hardware"
     },
     {
         title: "Computer Hardware Basics",
         provider: "Cisco Networking Academy",
         date: "August 2025",
-        icon: <FaLaptop className="text-blue-800 text-xl" />,
+        icon: <FaLaptop className="text-indigo-800 text-xl" />,
         category: "Hardware"
     },
     {
@@ -81,16 +81,16 @@ const courses = [
         title: "Version Control with Git",
         provider: "learn.udacity.com",
         date: "2022",
-        icon: <FaNetworkWired className="text-blue-500 text-xl" />,
+        icon: <FaNetworkWired className="text-indigo-500 text-xl" />,
         category: "Tools"
     }
 ];
 
 const categoryColors = {
-    "Programming": "bg-blue-100 text-blue-800",
+    "Programming": "bg-indigo-100 text-indigo-800",
     "Database": "bg-green-100 text-green-800",
     "Hardware": "bg-purple-100 text-purple-800",
-    "Low-Code": "bg-purple-50 text-[#7B6CF6]", // Changed to purple theme
+    "Low-Code": "bg-purple-50 text-[#D9734E]", // Changed to purple theme
     "Data Science": "bg-indigo-100 text-indigo-800",
     "Management": "bg-yellow-100 text-yellow-800",
     "Research": "bg-red-100 text-red-800",
@@ -117,13 +117,13 @@ const Courses = () => {
                     className="mb-12 text-center"
                 >
                     <div className="inline-flex items-center justify-center w-16 h-16 bg-white rounded-full mb-4 shadow-md">
-                        <FaGraduationCap className="text-[#7B6CF6] text-2xl" />
+                        <FaGraduationCap className="text-[#D9734E] text-2xl" />
                     </div>
                     <h2 className="text-4xl font-bold text-gray-800 mb-4">Courses & Certifications</h2>
                     <p className="text-gray-600 text-lg max-w-2xl mx-auto mb-8">
                         Continuous learning and professional development
                     </p>
-                    <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto"></div>
+                    <div className="w-24 h-1 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] mx-auto"></div>
                 </motion.div>
 
                 <div className="flex flex-wrap justify-center gap-3 mb-10">
@@ -133,7 +133,7 @@ const Courses = () => {
                             onClick={() => setFilter(category)}
                             className={`px-4 py-2 rounded-full font-medium transition-all ${
                                 filter === category
-                                    ? 'bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] text-white shadow-lg'
+                                    ? 'bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] text-white shadow-lg'
                                     : 'bg-white text-gray-700 hover:bg-purple-50 shadow'
                             }`}
                         >
@@ -162,7 +162,7 @@ const Courses = () => {
                                     </span>
                                 </div>
                                 
-                                <h3 className="text-lg font-bold text-gray-800 mb-2 group-hover:text-[#7B6CF6] transition">
+                                <h3 className="text-lg font-bold text-gray-800 mb-2 group-hover:text-[#D9734E] transition">
                                     {course.title}
                                 </h3>
                                 
@@ -171,12 +171,12 @@ const Courses = () => {
                                 </div>
                                 
                                 <div className="flex items-center justify-between mt-4 pt-4 border-t border-gray-100">
-                                    <div className="flex items-center text-sm text-[#7B6CF6] font-medium">
+                                    <div className="flex items-center text-sm text-[#D9734E] font-medium">
                                         <FaCalendarAlt className="mr-2" />
                                         <span>{course.date}</span>
                                     </div>
                                     <div className="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center group-hover:bg-purple-200 transition">
-                                        <span className="text-[#7B6CF6] font-bold">✓</span>
+                                        <span className="text-[#D9734E] font-bold">✓</span>
                                     </div>
                                 </div>
                             </div>
@@ -191,7 +191,7 @@ const Courses = () => {
                     viewport={{ once: true }}
                     className="mt-12 text-center"
                 >
-                    <div className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] text-white rounded-full font-semibold">
+                    <div className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] text-white rounded-full font-semibold">
                         <FaGraduationCap className="mr-2" />
                         {filteredCourses.length} Courses Completed
                     </div>

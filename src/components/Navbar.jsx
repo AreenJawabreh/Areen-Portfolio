@@ -44,14 +44,14 @@ const Navbar = () => {
                         <div className="flex items-center space-x-6">
                            
                             <div className="flex items-center space-x-2 text-gray-600">
-                                <FaMapMarkerAlt className="text-[#7B6CF6]" />
+                                <FaMapMarkerAlt className="text-[#D9734E]" />
                                 <span className="text-sm">Palestine - Nablus</span>
                             </div>
                             <a 
                                 href="mailto:areenjawabreh55@gmail.com"
-                                className="flex items-center space-x-2 text-gray-600 hover:text-[#7B6CF6] transition"
+                                className="flex items-center space-x-2 text-gray-600 hover:text-[#D9734E] transition"
                             >
-                                <FaEnvelope className="text-[#7B6CF6]" />
+                                <FaEnvelope className="text-[#D9734E]" />
                                 <span className="text-sm">areenjawabreh55@gmail.com</span>
                             </a>
                         </div>
@@ -63,7 +63,7 @@ const Navbar = () => {
                                 rel="noopener noreferrer"
                                 className="p-2 bg-purple-100 rounded-full hover:bg-purple-200 transition"
                             >
-                                <FaLinkedin className="text-[#7B6CF6]" />
+                                <FaLinkedin className="text-[#D9734E]" />
                             </a>
                             <a 
                                 href="https://github.com/AreenJawabreh" 
@@ -71,7 +71,7 @@ const Navbar = () => {
                                 rel="noopener noreferrer"
                                 className="p-2 bg-purple-100 rounded-full hover:bg-purple-200 transition"
                             >
-                                <FaGithub className="text-[#7B6CF6]" />
+                                <FaGithub className="text-[#D9734E]" />
                             </a>
                         </div>
                     </div>
@@ -86,11 +86,11 @@ const Navbar = () => {
                                 <button
                                     key={item.id}
                                     onClick={() => scrollToSection(item.id)}
-                                    className="flex items-center space-x-2 text-gray-700 hover:text-[#7B6CF6] font-medium transition group"
+                                    className="flex items-center space-x-2 text-gray-700 hover:text-[#D9734E] font-medium transition group"
                                 >
-                                    <span className="text-[#7B6CF6]">{item.icon}</span>
+                                    <span className="text-[#D9734E]">{item.icon}</span>
                                     <span>{item.label}</span>
-                                    <span className="w-0 group-hover:w-full h-0.5 bg-[#7B6CF6] transition-all duration-300"></span>
+                                    <span className="w-0 group-hover:w-full h-0.5 bg-[#D9734E] transition-all duration-300"></span>
                                 </button>
                             ))}
                         </div>
@@ -108,7 +108,7 @@ const Navbar = () => {
                     <div className="flex justify-between items-center">
                         <div>
                             <h1 className="text-xl font-bold text-gray-800">Areen Jawabreh</h1>
-                            <p className="text-[#7B6CF6] font-semibold text-sm">Software Developer</p>
+                            <p className="text-[#D9734E] font-semibold text-sm">Software Developer</p>
                         </div>
                         
                         <button
@@ -131,15 +131,15 @@ const Navbar = () => {
 
                                     <div className="mb-6 space-y-3">
                                         <div className="flex items-center space-x-2 text-gray-600">
-                                            <FaPhone className="text-[#7B6CF6]" />
+                                            <FaPhone className="text-[#D9734E]" />
                                             <span>+970599777973</span>
                                         </div>
                                         <div className="flex items-center space-x-2 text-gray-600">
-                                            <FaMapMarkerAlt className="text-[#7B6CF6]" />
+                                            <FaMapMarkerAlt className="text-[#D9734E]" />
                                             <span>Palestine - Nablus</span>
                                         </div>
                                         <div className="flex items-center space-x-2 text-gray-600">
-                                            <FaEnvelope className="text-[#7B6CF6]" />
+                                            <FaEnvelope className="text-[#D9734E]" />
                                             <span>areenjawabreh55@gmail.com</span>
                                         </div>
                                         <div className="flex space-x-4 pt-2">
@@ -149,7 +149,7 @@ const Navbar = () => {
                                                 rel="noopener noreferrer"
                                                 className="p-2 bg-purple-100 rounded-full hover:bg-purple-200 transition"
                                             >
-                                                <FaLinkedin className="text-[#7B6CF6]" />
+                                                <FaLinkedin className="text-[#D9734E]" />
                                             </a>
                                             <a 
                                                 href="https://github.com/AreenJawabreh" 
@@ -157,7 +157,7 @@ const Navbar = () => {
                                                 rel="noopener noreferrer"
                                                 className="p-2 bg-purple-100 rounded-full hover:bg-purple-200 transition"
                                             >
-                                                <FaGithub className="text-[#7B6CF6]" />
+                                                <FaGithub className="text-[#D9734E]" />
                                             </a>
                                         </div>
                                     </div>
@@ -167,9 +167,9 @@ const Navbar = () => {
                                             <button
                                                 key={item.id}
                                                 onClick={() => scrollToSection(item.id)}
-                                                className="flex items-center space-x-3 w-full px-4 py-3 text-gray-700 hover:text-[#7B6CF6] hover:bg-purple-50 rounded-lg transition"
+                                                className="flex items-center space-x-3 w-full px-4 py-3 text-gray-700 hover:text-[#D9734E] hover:bg-purple-50 rounded-lg transition"
                                             >
-                                                <span className="text-[#7B6CF6]">{item.icon}</span>
+                                                <span className="text-[#D9734E]">{item.icon}</span>
                                                 <span className="font-medium">{item.label}</span>
                                             </button>
                                         ))}

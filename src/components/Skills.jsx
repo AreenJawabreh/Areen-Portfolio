@@ -10,7 +10,7 @@ import {
 const skillCategories = [
     {
         title: "AI & Automation",
-        icon: <FaRobot className="text-[#7B6CF6] text-2xl" />,
+        icon: <FaRobot className="text-[#D9734E] text-2xl" />,
         skills: [
             { name: "LangChain", icon: <FaRobot className="text-purple-600" /> },
             { name: "OpenAI API", icon: <FaBolt className="text-green-600" /> },
@@ -22,7 +22,7 @@ const skillCategories = [
     },
     {
         title: "Backend & Programming",
-        icon: <FaServer className="text-[#7B6CF6] text-2xl" />,
+        icon: <FaServer className="text-[#D9734E] text-2xl" />,
         skills: [
             { name: "C#", icon: <FaCode className="text-purple-600" />, level: 90 },
             { name: ".NET", icon: <FaWindows className="text-blue-600" />, level: 85 },
@@ -36,7 +36,7 @@ const skillCategories = [
     },
     {
         title: "Front End",
-        icon: <FaCode className="text-[#7B6CF6] text-2xl" />,
+        icon: <FaCode className="text-[#D9734E] text-2xl" />,
         skills: [
             { name: "HTML", icon: <FaHtml5 className="text-orange-600" />, level: 95 },
             { name: "CSS", icon: <FaCss3Alt className="text-blue-500" />, level: 90 },
@@ -47,7 +47,7 @@ const skillCategories = [
     },
     {
         title: "Databases",
-        icon: <FaDatabase className="text-[#7B6CF6] text-2xl" />,
+        icon: <FaDatabase className="text-[#D9734E] text-2xl" />,
         skills: [
             { name: "SQL Server", icon: <FaDatabase className="text-red-500" />, level: 85 },
             { name: "MongoDB", icon: <FaDatabase className="text-green-500" />, level: 75 },
@@ -57,7 +57,7 @@ const skillCategories = [
     },
     {
         title: "Tools & Platforms",
-        icon: <FaTools className="text-[#7B6CF6] text-2xl" />,
+        icon: <FaTools className="text-[#D9734E] text-2xl" />,
         skills: [
             { name: "Git", icon: <FaGitAlt className="text-orange-600" />, level: 85 },
             { name: "GitHub", icon: <FaGithub className="text-gray-800" />, level: 90 },
@@ -68,9 +68,9 @@ const skillCategories = [
     },
     {
         title: "Design",
-        icon: <FaPalette className="text-[#7B6CF6] text-2xl" />,
+        icon: <FaPalette className="text-[#D9734E] text-2xl" />,
         skills: [
-            { name: "Figma", icon: <FaPaintBrush className="text-[#7B6CF6]" />, level: 85 },
+            { name: "Figma", icon: <FaPaintBrush className="text-[#D9734E]" />, level: 85 },
             { name: "Canva", icon: <FaPalette className="text-blue-400" />, level: 90 }
         ]
     }
@@ -91,7 +91,7 @@ const Skills = () => {
                     <p className="text-gray-600 text-lg max-w-2xl mx-auto">
                         AI, automation and full-stack development
                     </p>
-                    <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto mt-4"></div>
+                    <div className="w-24 h-1 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] mx-auto mt-4"></div>
                 </motion.div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

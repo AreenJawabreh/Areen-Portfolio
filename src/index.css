@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -11,17 +11,22 @@
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
         'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #ffffff;
-    color: #1f2937;
+    background-color: #FFFCF8;
+    color: #2F2A26;
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 600;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+.font-hand {
+    font-family: 'Caveat', cursive;
 }
 
 /* Custom scrollbar */
@@ -30,16 +35,16 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ::-webkit-scrollbar-track {
-    background: #f5f3ff; /* Light purple background */
+    background: #FDF8F3; /* Light purple background */
 }
 
 ::-webkit-scrollbar-thumb {
-    background: linear-gradient(to bottom, #CDC1FF, #7B6CF6);
+    background: linear-gradient(to bottom, #F4C7A1, #D9734E);
     border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(to bottom, #7B6CF6, #5A4AE3);
+    background: linear-gradient(to bottom, #D9734E, #B4532F);
 }
 
 /* Smooth transitions */
@@ -94,7 +99,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Gradient text */
 .gradient-text {
-    background: linear-gradient(135deg, #CDC1FF, #7B6CF6, #5A4AE3);
+    background: linear-gradient(135deg, #F4C7A1, #D9734E, #B4532F);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -107,19 +112,19 @@ h1, h2, h3, h4, h5, h6 {
 
 .hover-lift:hover {
     transform: translateY(-5px);
-    box-shadow: 0 20px 40px rgba(123, 108, 246, 0.15); /* Purple shadow */
+    box-shadow: 0 20px 40px rgba(217, 115, 78, 0.15); /* Purple shadow */
 }
 
 /* Custom button styles */
 .btn-gradient {
-    background: linear-gradient(135deg, #CDC1FF, #7B6CF6);
+    background: linear-gradient(135deg, #F4C7A1, #D9734E);
     color: white;
     border: none;
     transition: all 0.3s ease;
 }
 
 .btn-gradient:hover {
-    background: linear-gradient(135deg, #7B6CF6, #5A4AE3);
-    box-shadow: 0 10px 20px rgba(123, 108, 246, 0.3);
+    background: linear-gradient(135deg, #D9734E, #B4532F);
+    box-shadow: 0 10px 20px rgba(217, 115, 78, 0.3);
     transform: translateY(-2px);
 }

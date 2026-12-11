@@ -40,7 +40,7 @@ const Projects = () => {
           <p className="text-gray-600 text-lg max-w-2xl mx-auto mb-8">
             AI, automation and web projects I've built
           </p>
-          <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto"></div>
+          <div className="w-24 h-1 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] mx-auto"></div>
         </motion.div>
 
         <div className="flex flex-wrap justify-center gap-3 mb-10">
@@ -54,7 +54,7 @@ const Projects = () => {
               onClick={() => setFilter(category)}
               className={`px-4 py-2 rounded-full font-medium transition-all ${
                 filter === category
-                  ? "bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] text-white shadow-lg"
+                  ? "bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] text-white shadow-lg"
                   : "bg-white text-gray-700 hover:bg-purple-50 shadow"
               }`}
             >
@@ -115,13 +115,13 @@ const Projects = () => {
                         rel="noopener noreferrer"
                         className="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center hover:bg-purple-200 transition"
                       >
-                        <FaExternalLinkAlt className="text-[#7B6CF6]" />
+                        <FaExternalLinkAlt className="text-[#D9734E]" />
                       </motion.a>
                       )}
                     </div>
                   </div>
 
-                  <h3 className="text-xl font-bold text-gray-800 mb-3 group-hover:text-[#7B6CF6] transition">
+                  <h3 className="text-xl font-bold text-gray-800 mb-3 group-hover:text-[#D9734E] transition">
                     {project.title}
                   </h3>
 
@@ -145,7 +145,7 @@ const Projects = () => {
                         .map((tech, techIndex) => (
                           <span
                             key={techIndex}
-                            className="px-3 py-1 bg-purple-50 text-[#7B6CF6] rounded-full text-xs font-medium"
+                            className="px-3 py-1 bg-purple-50 text-[#D9734E] rounded-full text-xs font-medium"
                           >
                             {tech}
                           </span>

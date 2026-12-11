@@ -9,8 +9,8 @@ const experiences = [
         location: "Nablus, Rafidia",
         period: "March 2025 - Present",
         description: "Monitored project progress, risks, and timelines using agile methodologies.Reviewed technical implementations to ensure alignment with project goals and quality standards.",
-        icon: <FaTasks className="text-[#7B6CF6] text-2xl" />,
-        color:  "from-[#CDC1FF] to-[#7B6CF6]"
+        icon: <FaTasks className="text-[#D9734E] text-2xl" />,
+        color:  "from-[#F4C7A1] to-[#D9734E]"
     },
     {
         title: "Software Developer",
@@ -18,8 +18,8 @@ const experiences = [
         location: "Ramallah, Batn El-Hawa",
         period: "December 2024 - May 2025",
         description: "Worked as a software developer specializing in low-code development using Emakin Platform to build and automate business processes for Palestine Standards Institutions(PSI).",
-        icon: <FaCode className="text-[#7B6CF6] text-2xl" />,
-        color:  "from-[#CDC1FF] to-[#7B6CF6]"
+        icon: <FaCode className="text-[#D9734E] text-2xl" />,
+        color:  "from-[#F4C7A1] to-[#D9734E]"
     },
 ];
 
@@ -35,10 +35,10 @@ const Experience = () => {
                     className="mb-12 text-center"
                 >
                     <div className="inline-flex items-center justify-center w-16 h-16 bg-purple-100 rounded-full mb-4">
-                        <FaBriefcase className="text-[#7B6CF6] text-2xl" />
+                        <FaBriefcase className="text-[#D9734E] text-2xl" />
                     </div>
                     <h2 className="text-4xl font-bold text-gray-800 mb-4">Work Experience</h2>
-                    <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto"></div>
+                    <div className="w-24 h-1 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] mx-auto"></div>
                 </motion.div>
 
                 <div className="relative">
@@ -53,7 +53,7 @@ const Experience = () => {
                             viewport={{ once: true }}
                             className={`mb-12 relative ${index % 2 === 0 ? 'md:pr-1/2 md:pl-4' : 'md:pl-1/2 md:pr-4'}`}
                         >
-                            <div className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-[#7B6CF6]">
+                            <div className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-[#D9734E]">
                                 <div className="flex items-start mb-4">
                                     <div className={`p-3 rounded-lg bg-gradient-to-r ${exp.color} mr-4`}>
                                         {exp.icon}
@@ -61,14 +61,14 @@ const Experience = () => {
                                     <div className="flex-1">
                                         <div className="flex flex-col md:flex-row md:items-center justify-between mb-2">
                                             <h3 className="text-xl font-bold text-gray-800">{exp.title}</h3>
-                                            <span className="px-3 py-1 bg-purple-100 text-[#7B6CF6] rounded-full text-sm font-medium">
+                                            <span className="px-3 py-1 bg-purple-100 text-[#D9734E] rounded-full text-sm font-medium">
                                                 {exp.period}
                                             </span>
                                         </div>
                                         <div className="flex items-center text-gray-600 mb-3">
                                             <span className="font-semibold text-gray-700">{exp.company}</span>
                                             <span className="mx-2">•</span>
-                                            <FaMapMarkerAlt className="text-[#7B6CF6] mr-1" />
+                                            <FaMapMarkerAlt className="text-[#D9734E] mr-1" />
                                             <span>{exp.location}</span>
                                         </div>
                                         <p className="text-gray-600 leading-relaxed">
@@ -78,7 +78,7 @@ const Experience = () => {
                                 </div>
                             </div>
                             
-                            <div className="hidden md:block absolute top-6 left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#7B6CF6] rounded-full border-4 border-white"></div>
+                            <div className="hidden md:block absolute top-6 left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#D9734E] rounded-full border-4 border-white"></div>
                         </motion.div>
                     ))}
                 </div>

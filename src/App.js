@@ -27,7 +27,7 @@ function App() {
     };
 
     return (
-        <div className="min-h-screen bg-white">
+        <div className="min-h-screen bg-[#FFFCF8]">
             {/* Use the new Navbar component */}
             <Navbar />
             
@@ -43,7 +43,7 @@ function App() {
             </main>
 
             {/* Footer */}
-            <footer className="bg-gradient-to-r from-[#7B6CF6] to-[#5A4AE3] text-white py-8">
+            <footer className="bg-gradient-to-r from-[#D9734E] to-[#B4532F] text-white py-8">
                 <div className="container mx-auto px-4">
                     <div className="text-center">
                         <p className="text-lg font-semibold mb-2">Areen Jawabreh</p>
@@ -68,7 +68,7 @@ function App() {
                         animate={{ opacity: 1, scale: 1 }}
                         exit={{ opacity: 0, scale: 0 }}
                         onClick={scrollToTop}
-                        className="fixed bottom-8 right-8 w-12 h-12 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-40 flex items-center justify-center"
+                        className="fixed bottom-8 right-8 w-12 h-12 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-40 flex items-center justify-center"
                     >
                         <FaArrowUp />
                     </motion.button>

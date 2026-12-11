@@ -66,7 +66,7 @@ const Contact = () => {
                     <p className="text-gray-600 text-lg max-w-2xl mx-auto">
                         Interested in working together? Feel free to reach out!
                     </p>
-                    <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto mt-4"></div>
+                    <div className="w-24 h-1 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] mx-auto mt-4"></div>
                 </motion.div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
@@ -83,13 +83,13 @@ const Contact = () => {
                         <div className="space-y-6">
                             <div className="flex items-start">
                                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
-                                    <FaEnvelope className="text-[#7B6CF6] text-xl" />
+                                    <FaEnvelope className="text-[#D9734E] text-xl" />
                                 </div>
                                 <div>
                                     <h4 className="font-semibold text-gray-700">Email</h4>
                                     <a
                                         href="mailto:areenjawabreh55@gmail.com"
-                                        className="text-gray-600 hover:text-[#7B6CF6] transition"
+                                        className="text-gray-600 hover:text-[#D9734E] transition"
                                     >
                                         areenjawabreh55@gmail.com
                                     </a>
@@ -98,7 +98,7 @@ const Contact = () => {
 
                             <div className="flex items-start">
                                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
-                                    <FaMapMarkerAlt className="text-[#7B6CF6] text-xl" />
+                                    <FaMapMarkerAlt className="text-[#D9734E] text-xl" />
                                 </div>
                                 <div>
                                     <h4 className="font-semibold text-gray-700">Location</h4>
@@ -116,7 +116,7 @@ const Contact = () => {
                                     rel="noopener noreferrer"
                                     className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center hover:bg-purple-200 transition"
                                 >
-                                    <FaLinkedin className="text-[#7B6CF6] text-xl" />
+                                    <FaLinkedin className="text-[#D9734E] text-xl" />
                                 </a>
                                 <a
                                     href="https://github.com/AreenJawabreh"
@@ -124,7 +124,7 @@ const Contact = () => {
                                     rel="noopener noreferrer"
                                     className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center hover:bg-purple-200 transition"
                                 >
-                                    <FaGithub className="text-[#7B6CF6] text-xl" />
+                                    <FaGithub className="text-[#D9734E] text-xl" />
                                 </a>
                             </div>
                         </div>
@@ -147,7 +147,7 @@ const Contact = () => {
                                 required
                                 value={formData.name}
                                 onChange={handleChange}
-                                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#7B6CF6] focus:ring-2 focus:ring-purple-200 outline-none transition"
+                                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#D9734E] focus:ring-2 focus:ring-purple-200 outline-none transition"
                             />
 
                             <input
@@ -157,7 +157,7 @@ const Contact = () => {
                                 required
                                 value={formData.email}
                                 onChange={handleChange}
-                                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#7B6CF6] focus:ring-2 focus:ring-purple-200 outline-none transition"
+                                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#D9734E] focus:ring-2 focus:ring-purple-200 outline-none transition"
                             />
 
                             <textarea
@@ -167,14 +167,14 @@ const Contact = () => {
                                 required
                                 value={formData.message}
                                 onChange={handleChange}
-                                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#7B6CF6] focus:ring-2 focus:ring-purple-200 outline-none resize-none transition"
+                                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-[#D9734E] focus:ring-2 focus:ring-purple-200 outline-none resize-none transition"
                             />
 
                             <motion.button
                                 whileHover={{ scale: 1.02 }}
                                 whileTap={{ scale: 0.98 }}
                                 type="submit"
-                                className="w-full py-3 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] text-white font-semibold rounded-lg flex items-center justify-center hover:opacity-90 transition-opacity"
+                                className="w-full py-3 bg-gradient-to-r from-[#F4C7A1] to-[#D9734E] text-white font-semibold rounded-lg flex items-center justify-center hover:opacity-90 transition-opacity"
                             >
                                 <FaPaperPlane className="mr-2" />
                                 Send Message
