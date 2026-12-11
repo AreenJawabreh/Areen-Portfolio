@@ -47,7 +47,7 @@ function App() {
                 <div className="container mx-auto px-4">
                     <div className="text-center">
                         <p className="text-lg font-semibold mb-2">Areen Jawabreh</p>
-                        <p className="text-purple-100 mb-4">Software Developer & Computer Engineer</p>
+                        <p className="text-purple-100 mb-4">Software Developer | Python, AI & Automation</p>
                         <div className="flex justify-center space-x-4 mb-4">
                             <a href="mailto:areenjawabreh55@gmail.com" className="hover:text-purple-200 transition">
                                 areenjawabreh55@gmail.com

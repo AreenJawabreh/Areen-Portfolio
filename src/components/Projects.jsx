@@ -3,12 +3,10 @@ import { motion } from "framer-motion";
 import {
   FaGithub,
   FaExternalLinkAlt,
-  FaCode,
   FaFilter,
   FaCalendarAlt,
-  FaUserTie,
 } from "react-icons/fa";
-import { projects, projectStats } from "../data/projects";
+import { projects } from "../data/projects";
 
 const Projects = () => {
   const [filter, setFilter] = useState("All");
@@ -40,7 +38,7 @@ const Projects = () => {
             Featured Projects
           </h2>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto mb-8">
-            Innovative solutions I've built using modern technologies
+            AI, automation and web projects I've built
           </p>
           <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto"></div>
         </motion.div>
@@ -94,26 +92,32 @@ const Projects = () => {
                       </div>
                     </div>
                     <div className="flex space-x-2">
+                      {project.github && (
                       <motion.a
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.9 }}
                         href={project.github}
+                        aria-label={`${project.title} on GitHub`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition"
                       >
                         <FaGithub className="text-gray-700" />
                       </motion.a>
+                      )}
+                      {project.live && (
                       <motion.a
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.9 }}
                         href={project.live}
+                        aria-label={`Open ${project.title}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center hover:bg-purple-200 transition"
                       >
                         <FaExternalLinkAlt className="text-[#7B6CF6]" />
                       </motion.a>
+                      )}
                     </div>
                   </div>
 
@@ -125,17 +129,19 @@ const Projects = () => {
                     {project.description}
                   </p>
 
+                  {project.year && (
                   <div className="flex items-center justify-between mb-4 text-sm text-gray-500">
                     <div className="flex items-center">
                       <FaCalendarAlt className="mr-1" />
                       <span>{project.year}</span>
                     </div>
                   </div>
+                  )}
 
                   <div className="mb-6">
                     <div className="flex flex-wrap gap-2">
                       {project.technologies
-                        .slice(0, 4)
+                        .slice(0, 5)
                         .map((tech, techIndex) => (
                           <span
                             key={techIndex}
@@ -144,9 +150,9 @@ const Projects = () => {
                             {tech}
                           </span>
                         ))}
-                      {project.technologies.length > 4 && (
+                      {project.technologies.length > 5 && (
                         <span className="px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-xs font-medium">
-                          +{project.technologies.length - 4} more
+                          +{project.technologies.length - 5} more
                         </span>
                       )}
                     </div>

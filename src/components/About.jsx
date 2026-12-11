@@ -34,9 +34,10 @@ const About = () => {
             viewport={{ once: true }}
             className="text-xl text-gray-600 leading-relaxed"
           >
-            I am a Software Developer with solid experience in programming and a strong passion 
-            for technology. Currently working at CoreTech as a Project Manager while also having 
-            experience as a Software Developer specializing in low-code development using Emakin Platform.
+            I am a Software Developer focused on Python, AI and automation. I build RAG chatbots,
+            APIs and automated workflows, and I bring project management experience as a Project
+            Manager at CoreTech, after working as a developer automating business processes on the
+            Emakin low-code platform.
           </motion.p>
         </div>
 

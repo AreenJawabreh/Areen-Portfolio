@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { FaCode, FaUsers, FaLightbulb } from "react-icons/fa";
+import { FaRobot, FaUsers, FaCode } from "react-icons/fa";
 
 const Hero = () => {
   return (
@@ -18,19 +18,19 @@ const Hero = () => {
               <span className="text-4xl text-white font-bold">
                 <img
                   src="/Areen.png"
-                  alt="AJ Logo"
+                  alt="Areen Jawabreh"
                   className="w-36 h-36 object-cover rounded-full"
                 />
               </span>
             </div>
             <h2 className="text-5xl font-bold text-gray-800 mb-4">
-              Passionate{" "}
-              <span className="text-[#7B6CF6]">Software Developer</span>
+              Software Developer{" "}
+              <span className="text-[#7B6CF6]">| Python, AI & Automation</span>
             </h2>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-              I turn ideas into practical, high-quality applications using
-              cutting-edge technology. Skilled in full-stack development with a
-              focus on innovative solutions.
+              I build AI-powered tools, automated workflows and web applications
+              that save teams time, from RAG chatbots over your own documents to
+              business process automation.
             </p>
           </div>
 
@@ -40,13 +40,28 @@ const Hero = () => {
               className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition"
             >
               <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
-                <FaCode className="text-[#CDC1FF] text-2xl" />
+                <FaRobot className="text-[#7B6CF6] text-2xl" />
+              </div>
+              <h3 className="text-lg font-semibold text-gray-800 mb-2">
+                AI & Automation
+              </h3>
+              <p className="text-gray-600">
+                RAG chatbots, LLM integrations and automated business workflows
+              </p>
+            </motion.div>
+
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition"
+            >
+              <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
+                <FaCode className="text-[#7B6CF6] text-2xl" />
               </div>
               <h3 className="text-lg font-semibold text-gray-800 mb-2">
                 Full-Stack Development
               </h3>
               <p className="text-gray-600">
-                Expert in both frontend and backend technologies
+                APIs and web apps with Python, C#/.NET and React
               </p>
             </motion.div>
 
@@ -55,28 +70,13 @@ const Hero = () => {
               className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition"
             >
               <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
-                <FaUsers className="text-[#CDC1FF] text-2xl" />
+                <FaUsers className="text-[#7B6CF6] text-2xl" />
               </div>
               <h3 className="text-lg font-semibold text-gray-800 mb-2">
-                Team Collaboration
+                Project Management
               </h3>
               <p className="text-gray-600">
-                Effective group work and project management
-              </p>
-            </motion.div>
-
-            <motion.div
-              whileHover={{ scale: 1.05 }}
-              className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition"
-            >
-              <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
-                <FaLightbulb className="text-[#CDC1FF] text-2xl" />
-              </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-2">
-                Innovation Focus
-              </h3>
-              <p className="text-gray-600">
-                Creating practical, high-quality solutions
+                Clear scope, regular updates and on-time delivery
               </p>
             </motion.div>
           </div>

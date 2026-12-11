@@ -4,10 +4,22 @@ import {
     FaCode, FaServer, FaDatabase, FaTools, FaPalette, 
     FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaGitAlt,
     FaGithub, FaWindows, FaPython, FaPaintBrush, FaCloud,
-    FaMobileAlt, FaCheckCircle, FaBolt
+    FaMobileAlt, FaCheckCircle, FaBolt, FaRobot, FaDocker, FaSearch, FaCogs
 } from 'react-icons/fa';
 
 const skillCategories = [
+    {
+        title: "AI & Automation",
+        icon: <FaRobot className="text-[#7B6CF6] text-2xl" />,
+        skills: [
+            { name: "LangChain", icon: <FaRobot className="text-purple-600" /> },
+            { name: "OpenAI API", icon: <FaBolt className="text-green-600" /> },
+            { name: "RAG Systems", icon: <FaSearch className="text-indigo-600" /> },
+            { name: "Pinecone (Vector DB)", icon: <FaDatabase className="text-blue-600" /> },
+            { name: "Streamlit", icon: <FaCode className="text-red-500" /> },
+            { name: "Emakin (Low-Code)", icon: <FaCogs className="text-teal-600" /> }
+        ]
+    },
     {
         title: "Backend & Programming",
         icon: <FaServer className="text-[#7B6CF6] text-2xl" />,
@@ -16,6 +28,8 @@ const skillCategories = [
             { name: ".NET", icon: <FaWindows className="text-blue-600" />, level: 85 },
             { name: "Node.js", icon: <FaNodeJs className="text-green-600" />, level: 80 },
             { name: "Python", icon: <FaPython className="text-yellow-600" />, level: 75 },
+            { name: "FastAPI", icon: <FaBolt className="text-teal-600" /> },
+            { name: "Django", icon: <FaPython className="text-green-700" /> },
             { name: "REST APIs", icon: <FaCloud className="text-indigo-600" />, level: 85 },
             { name: "OOP", icon: <FaBolt className="text-red-600" />, level: 90 }
         ]
@@ -47,6 +61,7 @@ const skillCategories = [
         skills: [
             { name: "Git", icon: <FaGitAlt className="text-orange-600" />, level: 85 },
             { name: "GitHub", icon: <FaGithub className="text-gray-800" />, level: 90 },
+            { name: "Docker", icon: <FaDocker className="text-blue-500" /> },
             { name: "Postman", icon: <FaCloud className="text-orange-500" />, level: 80 },
             { name: "Appian", icon: <FaTools className="text-blue-600" />, level: 75 }
         ]
@@ -74,7 +89,7 @@ const Skills = () => {
                 >
                     <h2 className="text-4xl font-bold text-gray-800 mb-4">Professional Skills</h2>
                     <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-                        Comprehensive technical expertise across full-stack development
+                        AI, automation and full-stack development
                     </p>
                     <div className="w-24 h-1 bg-gradient-to-r from-[#CDC1FF] to-[#7B6CF6] mx-auto mt-4"></div>
                 </motion.div>
