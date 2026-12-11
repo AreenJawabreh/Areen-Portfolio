@@ -4,13 +4,13 @@ export const projects = [
     {
         id: 1,
         title: "CV Search AI Chatbot (RAG)",
-        description: "A Retrieval-Augmented Generation app that answers questions about a pool of CVs, like \"Who has Python experience?\". It retrieves the most relevant CV sections from a vector database and generates an answer with the OpenAI API, with an option to show the sources it used.",
+        description: "A Retrieval-Augmented Generation app that answers questions about a pool of CVs, like \"Who has Python experience?\". It searches a Pinecone vector database for the most relevant CV sections and has an LLM answer only from them, citing the source CV.",
         technologies: [
             "Python",
             "FastAPI",
             "LangChain",
-            "OpenAI API",
             "Pinecone",
+            "LLM (OpenRouter)",
             "Streamlit",
             "Docker"
         ],
@@ -23,11 +23,12 @@ export const projects = [
     {
         id: 2,
         title: "30 Days of Automation",
-        description: "An ongoing daily challenge where I build a small Python automation each day, practicing the scripts, integrations and workflows that save time on repetitive tasks.",
+        description: "A daily Python automation challenge. Highlights: a pharmacy weekly report that merges 3 messy sales files into a formatted Excel report with charts and low-stock alerts, a safe folder organizer, and a flashcards builder using 3 REST APIs.",
         technologies: [
             "Python",
-            "Automation",
-            "Scripting"
+            "pandas",
+            "Excel Automation",
+            "REST APIs"
         ],
         github: "https://github.com/AreenJawabreh/30-days-of-automation",
         live: "",

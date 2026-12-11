@@ -13,7 +13,8 @@ const skillCategories = [
         icon: <FaRobot className="text-[#D9734E] text-2xl" />,
         skills: [
             { name: "LangChain", icon: <FaRobot className="text-purple-600" /> },
-            { name: "OpenAI API", icon: <FaBolt className="text-green-600" /> },
+            { name: "LLM APIs (OpenRouter)", icon: <FaBolt className="text-green-600" /> },
+            { name: "pandas & Excel Automation", icon: <FaDatabase className="text-green-700" /> },
             { name: "RAG Systems", icon: <FaSearch className="text-indigo-600" /> },
             { name: "Pinecone (Vector DB)", icon: <FaDatabase className="text-blue-600" /> },
             { name: "Streamlit", icon: <FaCode className="text-red-500" /> },
